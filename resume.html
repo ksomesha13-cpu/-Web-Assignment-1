@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resume - SOMESHA K.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Same Navigation as index.html -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-user-tie"></i>  SOMESHA k
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="#resume" class="nav-link active">Resume</a></li>
+                <li><a href="biodata.html" class="nav-link">Bio-Data</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="resume-container">
+        <section class="resume-header">
+            <div class="container">
+                <div class="profile-section">
+                    <div class="profile-image">
+                        <i class="fas fa-user-graduate"></i>
+                    </div>
+                    <div class="profile-info">
+                        <h1>SOMESHA K.</h1>
+                        <h2>B.Tech Computer Science Engineering</h2>
+                        <p>5th Semester | CGPA: 7.9 | Karnataka, Bengaluru</p>
+                        <div class="profile-links">
+                            <a href="mailto: ksomesha13@email.com" class="btn btn-primary">
+                                <i class="fas fa-envelope"></i> Email
+                            </a>
+                            <a href="tel:+91 6366328302" class="btn btn-secondary">
+                                <i class="fas fa-phone"></i> Call
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="resume-body container">
+            <!-- Education -->
+            <div class="resume-section">
+                <h2><i class="fas fa-graduation-cap"></i> Education</h2>
+                <div class="timeline">
+                    <div class="timeline-item">
+                        <div class="timeline-date">2023 - Present</div>
+                        <div class="timeline-content">
+                            <h3>B.Tech CSE (5th Sem)</h3>
+                            <p>S.J.M. Institute of Technology – Chitradurga, Karnataka | CGPA: 7.9</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2021 - 2023</div>
+                        <div class="timeline-content">
+                            <h3>Class 12th - 68.9%</h3>
+                            <p>M.E.S PU College, Davangere, Karnataka Board</p>
+                        </div>
+                    </div>
+                    <div class="timeline-item">
+                        <div class="timeline-date">2019 - 2021</div>
+                        <div class="timeline-content">
+                            <h3>Class 10th - 94.7%</h3>
+                            <p>  Jnana Jyothi school Halavudara, Chitradurga Karnataka Board</p>
+                        </div> 
+                    </div>
+                </div>
+            </div>
+
+            <!-- Skills -->
+            <div class="resume-section">
+                <h2><i class="fas fa-code"></i> Technical Skills</h2>
+                <div class="skills-grid">
+                    <div class="skill-category">
+                        <h4>Frontend</h4>
+                        <div class="skill-bar">
+                            <span>HTML/CSS</span>
+                            <div class="skill-progress" data-width="95%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>jQuery</span>
+                            <div class="skill-progress" data-width="85%"></div>
+                        </div>
+                    </div>
+                    <div class="skill-category">
+                        <h4>Backend</h4>
+                        <div class="skill-bar">
+                            <span>PHP</span>
+                            <div class="skill-progress" data-width="80%"></div>
+                        </div>
+                        <div class="skill-bar">
+                            <span>MySQL</span>
+                            <div class="skill-progress" data-width="75%"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Projects -->
+            <div class="resume-section">
+                <h2><i class="fas fa-project-diagram"></i> Projects</h2>
+                <div class="projects-grid">
+                    <div class="project-card">
+                        <h3>Scholarship Portal</h3>
+                        <p>Full-stack web app with HTML/CSS/JS/jQuery/PHP + cloud hosting</p>
+                        <span class="project-tech">HTML | CSS | jQuery | PHP</span>
+                    </div>
+                    <div class="project-card">
+                        <h3>AICTE Assessment</h3>
+                        <p>Completed 100/100 questions - Student Learning Assessment</p>
+                        <span class="project-tech">Assessment | Certification</span>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Download Button -->
+            <div class="download-section">
+                <a href="#" class="btn btn-primary btn-large" id="downloadResume">
+                    <i class="fas fa-download"></i> Download PDF Resume
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 SOMESHA K. | Professional Resume Portfolio</p>
+        </div>
+    </footer>
+</body>
+</html>

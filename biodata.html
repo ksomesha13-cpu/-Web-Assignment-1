@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bio-Data - SOMESHA K.</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="script.js"></script>
+</head>
+<body>
+    <!-- Navigation (same as above) -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <i class="fas fa-user-tie"></i> SOMESHA K.
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html#home" class="nav-link">Home</a></li>
+                <li><a href="resume.html" class="nav-link">Resume</a></li>
+                <li><a href="#biodata" class="nav-link active">Bio-Data</a></li>
+                <li><a href="index.html#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <main class="biodata-container">
+        <section class="biodata-header">
+            <div class="container">
+                <h1>BIO-DATA</h1>
+                <div class="biodata-meta">
+                    <span>Application for Scholarship/Admission</span>
+                    <span>Date: <?= date('d M Y') ?></span>
+                </div>
+            </div>
+        </section>
+
+        <section class="biodata-body container">
+            <div class="biodata-grid">
+                <!-- Personal Information -->
+                <div class="biodata-section">
+                    <h2><i class="fas fa-user"></i> Personal Information</h2>
+                    <div class="info-table">
+                        <div class="info-row">
+                            <span class="label">Full Name:</span>
+                            <span class="value">SOMESHA K.</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Date of Birth:</span>
+                            <span class="value">20 September  2005</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Gender:</span>
+                            <span class="value">Male</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Nationality:</span>
+                            <span class="value">Indian</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Contact:</span>
+                            <span class="value">+91 6366328302</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Email:</span>
+                            <span class="value">ksomesha13@email.com</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Academic Information -->
+                <div class="biodata-section">
+                    <h2><i class="fas fa-book"></i> Academic Qualifications</h2>
+                    <div class="info-table">
+                        <div class="info-row">
+                            <span class="label">Degree:</span>
+                            <span class="value">B.Tech Computer Science Engineering</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Institution:</span>
+                            <span class="value">S.J.M. Institute of Technology, Chitradurga</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">Year:</span>
+                            <span class="value">2023 - Present (5th Semester)</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">CGPA:</span>
+                            <span class="value">7.9 / 10</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">12th:</span>
+                            <span class="value">68.9% - 2023 (Karnataka Board)</span>
+                        </div>
+                        <div class="info-row">
+                            <span class="label">10th:</span>
+                            <span class="value">94.7% - 2021 (Karnataka Board)</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Family & Financial -->
+                <div class="biodata-section full-width">
+                    <h2><i class="fas fa-home"></i> Family & Financial Details</h2>
+                    <div class="info-grid">
+                        <div>
+                            <span class="label">Father's Name:</span>
+                            <span class="value">Karibasappa K A</span>
+                        </div>
+                        <div>
+                            <span class="label">Father's Occupation:</span>
+                            <span class="value"> Agriculture</span>
+                        </div>
+                        <div>
+                            <span class="label">Annual Income:</span>
+                            <span class="value">₹30,000</span>
+                        </div>
+                        <div>
+                            <span class="label">Address:</span>
+                            <span class="value">kattigehalli, Jagalur,Davangere, Karnataka 577521</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Declaration -->
+            <div class="declaration">
+                <h3>Declaration</h3>
+                <p>I hereby declare that the above mentioned information is true to the best of my knowledge and belief.</p>
+                <div class="signature-section">
+                    <div class="signature-placeholder">
+                        <i class="fas fa-signature"></i>
+                        <span>SOMESHA K.</span>
+                    </div>
+                    <div class="date-place">
+                        <span> Davangere, <?= date('d M Y') ?></span>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2025 SOMESHA K. | Bio-Data Document</p>
+        </div>
+    </footer>
+</body>
+</html>
